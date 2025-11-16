@@ -1,0 +1,54 @@
+.dashboard-background {
+  background: linear-gradient(135deg, #eef5ff, #f9f7ff, #ffffff);
+  min-height: 100vh;
+}
+
+.gradient-progressbar {
+  background: linear-gradient(90deg, #10b981, #06b6d4);
+  color: white;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 20px;
+  display: inline-block;
+  text-align: center;
+}
+
+.gradient-heading {
+  background: linear-gradient(90deg, #3b82f6, #2563eb, #9333ea);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  background-size: 100%;
+  font-weight: bold;
+}
+
+.custombadges-match{
+  background: rgb(226, 251, 232);
+  color:rgb(76, 126, 82); 
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  text-align: center;
+}
+
+.custombadges-unmatch{
+  background: rgb(252, 243, 203);
+  color:rgb(173, 84, 13); 
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  text-align: center;
+}
+.gradient-button {
+  background: linear-gradient(90deg, #3b82f6, #2563eb, #9333ea);
+  color: white;
+  font-weight:lighter;
+  padding: 12px 24px;
+  border-radius: 20px;
+  display: inline-block;
+  text-align: center;
+}
